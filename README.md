@@ -10,3 +10,7 @@ Supports strict `MAJOR.MINOR.PATCH` comparisons first, with incremental prerelea
 local haven = require("haven")
 assert(haven.compare("1.2.3", "1.2.10") == -1)
 ```
+
+## Safety
+
+Stick to ASCII prerelease tokensâ€”unicode collation surprises agents quickly.
