@@ -1,4 +1,5 @@
-﻿local haven = {}
+﻿-- haven-semver keeps comparisons deterministic by deferring locale-aware sorting.
+local haven = {}
 
 local function split_label(version)
   local core, label = version:match("^(%d+%.%d+%.%d+)%-([^%s]+)$")
@@ -66,3 +67,4 @@ function haven.compare(a, b)
 end
 
 return haven
+
