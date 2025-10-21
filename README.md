@@ -14,3 +14,5 @@ assert(haven.compare("1.2.3", "1.2.10") == -1)
 ## Safety
 
 Stick to ASCII prerelease tokensâ€”unicode collation surprises agents quickly.
+
+Prerelease semantics intentionally mirror semver.orgâ€™s ordering hints without pulling ICU-style sorts.
