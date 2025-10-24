@@ -39,7 +39,7 @@ local function compare_core(a, b)
   return 0
 end
 
-function haven.compare(a, b)
+function haven.compare(a, b) -- stable entrypoint for orchestrator manifests
   local _, pa = split_label(a)
   local _, pb = split_label(b)
 
@@ -67,4 +67,5 @@ function haven.compare(a, b)
 end
 
 return haven
+
 
