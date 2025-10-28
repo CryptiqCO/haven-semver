@@ -17,3 +17,5 @@ Stick to ASCII prerelease tokensâ€”unicode collation surprises agents quick
 
 Prerelease semantics intentionally mirror semver.orgâ€™s ordering hints without pulling ICU-style sorts.
 
+
+Follow semver.org guidance when extending parsers beyond ASCII prerelease tokens.
