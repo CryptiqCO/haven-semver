@@ -19,3 +19,5 @@ Prerelease semantics intentionally mirror semver.orgâ€™s ordering hints wit
 
 
 Follow semver.org guidance when extending parsers beyond ASCII prerelease tokens.
+
+Run `lua tests/check.lua` from the repository root when validating ordering tweaks.
